@@ -2,12 +2,8 @@
 const today = new Date();
 ---
 
----
-const username = "withastro";
----
-
 <footer>
-  <p>Learn more about my projects on</p>
+	&copy; {today.getFullYear()} Ηλίας Τασιόπουλος. Με επιφύλαξη παντός δικαιώματος.
 </footer>
 <style>
 	footer {
@@ -15,18 +11,5 @@ const username = "withastro";
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
 		color: rgb(var(--gray));
 		text-align: center;
-	}
-	.social-links {
-		display: flex;
-		justify-content: center;
-		gap: 1em;
-		margin-top: 1em;
-	}
-	.social-links a {
-		text-decoration: none;
-		color: rgb(var(--gray));
-	}
-	.social-links a:hover {
-		color: rgb(var(--gray-dark));
 	}
 </style>
